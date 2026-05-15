@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Résumé chapitre 2 — 1896-1945</title>
+<style>
+:root{
+  --fond:#f5f0e8;
+  --carte:#fffef9;
+  --texte:#1a1f2e;
+  --muted:#6b7280;
+  --bleu:#0f2a4a;
+  --bleu2:#1a4570;
+  --pale:#e8eef5;
+  --ligne:#d6c99a;
+  --or:#b8922a;
+  --orpale:#fdf6e3;
+  --orbordure:#d4a843;
+  --rouge:#8f3f3f;
+  --rougepale:#f7eeee;
+  --vert:#406b50;
+  --vertpale:#edf5ef;
+  --ombre:0 6px 18px rgba(10,20,40,.10);
+  --rayon:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Verdana,Geneva,sans-serif;background:var(--fond);color:var(--texte);line-height:1.55;font-size:16px}
+header{background:linear-gradient(135deg,#071828,#0f2a4a);color:white;padding:1.4rem 1rem 1rem;text-align:center;border-bottom:4px solid var(--orbordure)}
+header h1{font-size:1.3rem;line-height:1.25;margin:0;text-transform:uppercase;letter-spacing:.04em}
+header p{margin:.55rem 0 0;color:#c8d8e8;font-size:.9rem}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:2px solid var(--ligne);box-shadow:0 2px 12px rgba(20,35,50,.10)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;padding:.55rem .9rem}
+.nav-titre{font-size:.85rem;font-weight:800;color:var(--bleu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%}
+.hamburger{background:none;border:none;cursor:pointer;padding:.3rem .4rem;display:flex;flex-direction:column;gap:5px;flex-shrink:0}
+.hamburger span{display:block;width:24px;height:2.5px;background:var(--bleu2);border-radius:2px;transition:transform .25s,opacity .25s}
+.hamburger.ouvert span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamburger.ouvert span:nth-child(2){opacity:0}
+.hamburger.ouvert span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.nav-menu{display:none;flex-direction:column;padding:.4rem 0 .6rem;border-top:1px solid var(--ligne)}
+.nav-menu.ouvert{display:flex}
+.nav-menu a{display:block;color:var(--bleu2);text-decoration:none;padding:.62rem 1.1rem;font-size:.88rem;font-weight:700;border-left:4px solid transparent;transition:background .15s,border-color .15s}
+.nav-menu a:hover{background:var(--pale)}
+.nav-menu a.actif{color:var(--bleu);border-left-color:var(--bleu);background:var(--pale)}
+main{max-width:900px;margin:0 auto;padding:1rem}
+section{margin:0 0 2rem}
+h2{font-size:1.15rem;line-height:1.25;background:var(--pale);border-left:7px solid var(--bleu2);padding:.9rem;border-radius:var(--rayon);color:var(--bleu);box-shadow:var(--ombre)}
+h3{font-size:1rem;margin:.2rem 0 .55rem;color:var(--bleu2)}
+p{margin:.35rem 0 .7rem}
+ul{margin:.35rem 0 .7rem 1.1rem;padding:0}
+li{margin:.38rem 0}
+strong{font-weight:800}
+.carte{background:var(--carte);border:1px solid #dde3ea;border-radius:var(--rayon);box-shadow:var(--ombre);padding:1.1rem;margin:.9rem 0}
+.resume{background:#fffdf9;border-left:6px solid var(--or)}
+.mini-titre{display:inline-block;background:var(--orpale);color:var(--bleu);font-weight:800;font-size:.78rem;padding:.24rem .55rem;border-radius:999px;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:.03em}
+.schema{margin:.85rem 0;padding:.9rem;background:var(--orpale);border:1px solid var(--orbordure);border-radius:14px}
+.etape{background:var(--carte);border:1px solid var(--orbordure);border-left:5px solid var(--orbordure);border-radius:12px;padding:.75rem;margin:.15rem 0}
+.etape p{margin:.25rem 0 0}
+.tag{display:inline-block;background:var(--orpale);color:var(--bleu);font-size:.72rem;font-weight:800;border-radius:999px;padding:.22rem .5rem;text-transform:uppercase;letter-spacing:.03em;border:1px solid var(--orbordure)}
+.fleche{width:3px;height:28px;background:var(--orbordure);margin:.25rem auto;border-radius:999px;position:relative}
+.fleche:after{content:"";position:absolute;bottom:-1px;left:50%;width:10px;height:10px;border-right:3px solid var(--orbordure);border-bottom:3px solid var(--orbordure);transform:translateX(-50%) rotate(45deg)}
+.opposition{display:grid;gap:.65rem;margin-top:.65rem}
+.idee{border:1px solid var(--ligne);border-radius:14px;padding:.75rem;background:#f8fafc}
+.idee h4{margin:.1rem 0 .4rem;color:var(--bleu);font-size:.92rem}
+.idee.rouge{background:var(--rougepale);border-left:5px solid var(--rouge)}
+.idee.vert{background:var(--vertpale);border-left:5px solid var(--vert)}
+.vs{width:42px;height:42px;border-radius:50%;background:var(--bleu);color:white;font-weight:900;margin:0 auto;display:flex;align-items:center;justify-content:center}
+.tableau{width:100%;border-collapse:collapse;background:white;border-radius:14px;overflow:hidden;border:1px solid var(--ligne);font-size:.9rem}
+.tableau th{background:var(--bleu);color:white;text-align:left;padding:.65rem}
+.tableau td{border-top:1px solid var(--ligne);padding:.65rem;vertical-align:top}
+.note{background:#eef4fb;border-left:5px solid var(--bleu2);border-radius:12px;padding:.75rem;margin:.75rem 0}
+.alerte{background:#fff4ed;border-left:5px solid var(--accent);border-radius:12px;padding:.75rem;margin:.75rem 0}
+.rappel{background:var(--rougepale);border-left:5px solid var(--rouge);border-radius:12px;padding:.75rem;margin:.75rem 0}
+.timeline{display:grid;gap:.55rem;margin:.75rem 0}
+.date{background:var(--carte);border:1px solid var(--ligne);border-left:6px solid var(--orbordure);border-radius:12px;padding:.7rem}
+.date strong{color:var(--or)}
+footer{color:var(--muted);font-size:.78rem;text-align:center;padding:2rem 1rem 4rem}
+.haut{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:var(--bleu);color:white;text-decoration:none;display:flex;align-items:center;justify-content:center;font-weight:900;box-shadow:var(--ombre)}
+@media(min-width:760px){header h1{font-size:1.7rem}h2{font-size:1.25rem}.opposition{grid-template-columns:1fr 50px 1fr;align-items:stretch}.vs{margin:auto}}
+</style>
+</head>
+<body id="haut">
+<header>
+  <h1>Chapitre 2 — Les nationalismes et l'autonomie du Canada</h1>
+  <p>Résumé de révision · 1896 à 1945 · HQC404</p>
+</header>
+<nav aria-label="Navigation">
+  <div class="nav-bar">
+    <span class="nav-titre" id="nav-titre-actif">Chronologie</span>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-menu" id="nav-menu">
+    <a href="#chrono">1. Chronologie</a>
+    <a href="#nationalismes">2. Nationalismes</a>
+    <a href="#industrialisation">3. Industrialisation</a>
+    <a href="#guerre1">4. Première Guerre mondiale</a>
+    <a href="#societe">5. Transformations sociales</a>
+    <a href="#depression">6. Grande Dépression</a>
+    <a href="#autonomie">7. Autonomie du Canada</a>
+    <a href="#clerco">8. Clérico-nationalisme</a>
+    <a href="#guerre2">9. Seconde Guerre mondiale</a>
+  </div>
+</nav>
+<main>
+<div style="background:var(--bleu);color:white;padding:.9rem 1.1rem;margin:.85rem 0;border-radius:var(--rayon);border-left:6px solid var(--orbordure);font-size:.97rem;line-height:1.6">
+  De 1896 à 1945, le Canada devient progressivement plus autonome par rapport au Royaume-Uni, pendant que le Québec est transformé par l'industrialisation, les guerres, la crise économique et les tensions entre nationalismes.
+</div>
+
+<section id="chrono">
+<h2>1. Chronologie</h2>
+<div class="timeline">
+  <div class="date"><strong>1896</strong> — Élection de Wilfrid Laurier : début de l'ère libérale.</div>
+  <div class="date"><strong>1899-1902</strong> — Guerre des Boers : Laurier envoie des volontaires (compromis).</div>
+  <div class="date"><strong>1905</strong> — Création de l'Alberta et de la Saskatchewan.</div>
+  <div class="date"><strong>1914-1918</strong> — Première Guerre mondiale.</div>
+  <div class="date"><strong>1917</strong> — Crise de la conscription : enrôlement obligatoire, forte opposition au Québec.</div>
+  <div class="date"><strong>1918</strong> — Droit de vote des femmes au fédéral.</div>
+  <div class="date"><strong>v. 1920</strong> — Population urbaine dépasse la population rurale au Québec.</div>
+  <div class="date"><strong>1929</strong> — Krach boursier : début de la Grande Dépression.</div>
+  <div class="date"><strong>1931</strong> — Statut de Westminster : autonomie extérieure du Canada.</div>
+  <div class="date"><strong>1939-1945</strong> — Seconde Guerre mondiale.</div>
+  <div class="date"><strong>1940</strong> — Droit de vote des femmes au Québec.</div>
+  <div class="date"><strong>1943</strong> — Fréquentation scolaire obligatoire (6-14 ans).</div>
+  <div class="date"><strong>1944</strong> — Conscription appliquée · Création d'Hydro-Québec.</div>
+</div>
+</section>
+
+<section id="nationalismes">
+<h2>2. Nationalismes et statut du Canada</h2>
+<div class="carte">
+  <h3>Le Canada : un dominion</h3>
+  <ul>
+    <li>Gouvernement responsable, mais dépend du Royaume-Uni pour les affaires extérieures.</li>
+    <li>Question centrale : le Canada doit-il suivre la Grande-Bretagne dans ses guerres?</li>
+    <li>Montée du libéralisme en politique intérieure (2e moitié du 19e s.).</li>
+    <li>Laurier : position de compromis, coopération sans participation automatique.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Deux visions s'opposent</h3>
+  <div class="opposition">
+    <div class="idee vert">
+      <h4>Impérialistes</h4>
+      <ul>
+        <li>Attachés à l'Empire britannique.</li>
+        <li>Pour le soutien militaire à la Grande-Bretagne.</li>
+        <li>Défense d'un Canada surtout anglophone et attaché à la culture britannique.</li>
+      </ul>
+    </div>
+    <div class="vs">VS</div>
+    <div class="idee rouge">
+      <h4>Nationalistes canadiens-français</h4>
+      <ul>
+        <li>Plus grande autonomie du Canada.</li>
+        <li>Contre le soutien militaire automatique.</li>
+        <li>Figure centrale : <strong>Henri Bourassa</strong>, fondateur du journal <em>Le Devoir</em>, défenseur du nationalisme canadien-français et principal opposant à l'impérialisme britannique.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="schema">
+  <div class="etape"><span class="tag">Contexte</span><p>Le Canada est lié à l'Empire britannique.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Opposition</span><p>Impérialistes veulent soutenir militairement la Grande-Bretagne; nationalistes canadiens-français s'y opposent.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Compromis (1899)</span><p>Laurier envoie des volontaires lors de la guerre des Boers, sans participation obligatoire.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Conséquence</span><p>Les tensions entre les deux camps restent présentes et resurgiront lors des guerres mondiales.</p></div>
+</div>
+</section>
+
+<section id="industrialisation">
+<h2>3. Deuxième phase d'industrialisation (1900-1930)</h2>
+<div class="carte">
+  <h3>1re phase vs 2e phase d'industrialisation</h3>
+  <table class="tableau">
+    <tr><th></th><th>1re phase (v. 1850-1900)</th><th>2e phase (1900-1930)</th></tr>
+    <tr><td><strong>Base économique</strong></td><td>Textile, chaussure, alimentation</td><td>Ressources naturelles, pâtes et papier, métallurgie, aluminium</td></tr>
+    <tr><td><strong>Énergie</strong></td><td>Vapeur, charbon</td><td>Hydroélectricité</td></tr>
+    <tr><td><strong>Capitaux</strong></td><td>Britanniques</td><td>Surtout américains (+60 %)</td></tr>
+    <tr><td><strong>Territoire</strong></td><td>Villes (Montréal, Québec)</td><td>Régions ressources (Mauricie, Saguenay, Abitibi)</td></tr>
+    <tr><td><strong>Structure</strong></td><td>Petites et moyennes entreprises</td><td>Capitalisme de monopole — grandes entreprises</td></tr>
+  </table>
+</div>
+
+<div class="carte">
+  <h3>Ressources naturelles et production</h3>
+  <ul>
+    <li><strong>Ressources :</strong> bois, mines, eau.</li>
+    <li><strong>Industrie lourde :</strong> pâtes et papier, métallurgie, aluminium.</li>
+    <li><strong>Manufactures :</strong> lait, fromage, vêtements, etc.</li>
+    <li><strong>Capitaux :</strong> surtout américains (plus de 60 % vers 1930).</li>
+    <li><strong>Capitalisme de monopole :</strong> regroupement entre les mains d'une seule grande entreprise.</li>
+    <li><strong>Rôle de l'État :</strong> intervient peu, défend la libre concurrence.</li>
+    <li><strong>Échanges commerciaux :</strong> réseau de transport pour faciliter les échanges · principaux partenaires : États-Unis et Royaume-Uni.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Le Québec dans l'industrialisation</h3>
+  <ul>
+    <li><strong>Montréal</strong> devient le principal centre industriel du Canada.</li>
+    <li>Les francophones occupent souvent des emplois moins bien payés et moins qualifiés que les anglophones dans les usines.</li>
+  </ul>
+</div>
+<div class="schema">
+  <div class="etape"><span class="tag">Cause</span><p>L'industrialisation crée des emplois en ville.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Exode rural</span><p>Les travailleurs quittent la campagne pour les usines, surtout à Montréal. Vers 1920, la population urbaine dépasse la population rurale.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Développement urbain</span><p>Les villes développent leurs services : police, pompiers, égouts, transports, santé publique.</p></div>
+</div>
+<div class="carte">
+  <h3>Immigration et territoire</h3>
+  <ul>
+    <li>Objectif : favoriser la croissance économique du Canada.</li>
+    <li>Majorité des immigrants : îles britanniques et États-Unis.</li>
+    <li>Création de la Saskatchewan et de l'Alberta (1905).</li>
+  </ul>
+</div>
+<div class="schema">
+  <div class="etape"><span class="tag">Politique</span><p>Le gouvernement favorise l'immigration pour stimuler la croissance économique.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Afflux</span><p>Arrivée massive d'immigrants, surtout dans l'Ouest canadien.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Tensions</span><p>Montée de la xénophobie chez les Canadiens anglais; réduction des droits des minorités francophones.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Restrictions</span><p>L'État impose des droits d'entrée aux immigrants de certains pays.</p></div>
+</div>
+<div class="carte">
+  <h3>Peuples autochtones</h3>
+  <ul>
+    <li>Le Canada ne reconnaît ni les droits ni la culture des peuples autochtones.</li>
+    <li>Régime des pensionnats indiens : objectif d'assimilation.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Mouvement syndical</h3>
+  <ul>
+    <li>Ouvriers canadiens adhèrent aux syndicats américains.</li>
+    <li>Le clergé s'y oppose → création de syndicats catholiques (dès 1901).</li>
+  </ul>
+</div>
+<div class="schema">
+  <div class="etape"><span class="tag">Problème</span><p>Conditions de travail difficiles : longues heures, bas salaires, peu de protection.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Action</span><p>Organisation syndicale et grèves pour faire pression sur les employeurs.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Tension</span><p>Clergé crée des syndicats catholiques pour contrer les syndicats américains.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Résultat</span><p>Plusieurs lois ouvrières adoptées entre 1900 et 1930.</p></div>
+</div>
+</section>
+
+<section id="guerre1">
+<h2>4. Première Guerre mondiale (1914-1918)</h2>
+<div class="carte">
+  <h3>Entrée en guerre</h3>
+  <ul>
+    <li>Canada : en tant que dominion, automatiquement entraîné dans le conflit.</li>
+    <li><strong>Robert Borden</strong> (premier ministre conservateur) décrète la <strong>Loi des mesures de guerre</strong> et impose la conscription en 1917 malgré la forte opposition du Québec.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Effort de guerre</h3>
+  <ul>
+    <li>Manufactures transformées pour produire du matériel militaire.</li>
+    <li>Obligations de la Victoire : emprunts citoyens pour <strong>financer</strong> l'effort de guerre.</li>
+    <li>Travail des femmes dans des secteurs non traditionnels.</li>
+    <li>Rétablissement civil des soldats après la guerre.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Crise de la conscription (1917)</h3>
+  <p>Obligation pour les hommes de s'enrôler. L'opposition est particulièrement forte au Québec : violentes manifestations à Québec-ville en 1918, sentiment que cette guerre est celle de l'Empire britannique et non celle des Canadiens français.</p>
+  <div class="opposition">
+    <div class="idee vert"><h4>Plusieurs Canadiens anglais</h4><p>Soutien à l'Empire, plus de soldats.</p></div>
+    <div class="vs">VS</div>
+    <div class="idee rouge"><h4>Plusieurs Canadiens français</h4><p>Refus de se battre pour une guerre britannique.</p></div>
+  </div>
+</div>
+<div class="schema">
+  <div class="etape"><span class="tag">Cause</span><p>La guerre exige plus de soldats.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Mesure</span><p>Le gouvernement impose la conscription.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Opposition</span><p>Violentes manifestations au Québec contre l'enrôlement obligatoire.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Conséquence</span><p>La crise creuse les tensions entre Canadiens français et Canadiens anglais.</p></div>
+</div>
+<div class="carte">
+  <h3>Conséquences internationales</h3>
+  <ul>
+    <li>Canada signe le traité de Versailles (1919) → siège à la <strong>Société des Nations</strong>.</li>
+    <li><strong>Statut de Westminster (1931)</strong> : le Canada obtient son indépendance extérieure.</li>
+  </ul>
+</div>
+</section>
+
+<section id="societe">
+<h2>5. Transformations sociales et culturelles</h2>
+<div class="carte">
+  <h3>Culture de masse</h3>
+  <ul>
+    <li><strong>Radio :</strong> nouvelles, musique, résultats sportifs, discours politiques.</li>
+    <li><strong>Cinéma :</strong> divertissement le plus populaire (opposition du clergé).</li>
+    <li><strong>Sports professionnels :</strong> baseball très populaire.</li>
+    <li><strong>Cabarets :</strong> danse, concerts de jazz.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Milieux urbains</h3>
+  <ul>
+    <li><strong>Santé publique :</strong> vaccination, pasteurisation du lait, filtration de l'eau.</li>
+    <li><strong>Services publics :</strong> police, pompiers, égouts, transports en commun.</li>
+    <li><strong>Infrastructures :</strong> réseau routier, hôtels, parcs, restaurants.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Luttes des femmes</h3>
+  <ul>
+    <li><strong>Éducation :</strong> collèges classiques, écoles ménagères, accès à l'université (1re femme en médecine à Montréal : 1925).</li>
+    <li><strong>Marché du travail :</strong> téléphonistes, vendeuses, employées de bureau, santé et éducation.</li>
+    <li><strong>Reconnaissance juridique :</strong> modification du code civil (ex. : femme peut disposer de son salaire).</li>
+    <li><strong>1918 :</strong> droit de vote au fédéral.</li>
+    <li><strong>1940 :</strong> droit de vote au Québec — figure marquante : <strong>Marie Gérin-Lajoie</strong>.</li>
+  </ul>
+  <div class="rappel">Le clergé, omniprésent dans la société québécoise, s'oppose aux revendications des femmes sur tous les plans.</div>
+</div>
+</section>
+
+<section id="depression">
+<h2>6. Grande Dépression (1929-1939)</h2>
+<div class="schema">
+  <div class="etape"><span class="tag">Cause</span><p>Krach boursier de 1929 → baisse de la demande américaine et des exportations canadiennes.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Conséquences</span><p>Baisse de la production manufacturière, hausse du chômage et de la pauvreté.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Réactions</span><p>Secours directs, travaux publics, colonisation, Office du crédit agricole.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Changement</span><p>Les gouvernements commencent à intervenir davantage dans l'économie (keynésianisme).</p></div>
+</div>
+<div class="carte">
+  <h3>Remise en question du capitalisme</h3>
+  <ul>
+    <li><strong>Keynésianisme :</strong> John Maynard Keynes défend l'intervention de l'État pour prévenir les ralentissements économiques.</li>
+    <li>Nouveaux partis politiques : Parti communiste, CCF, Parti national social-chrétien (fasciste), Crédit social.</li>
+  </ul>
+</div>
+</section>
+
+<section id="autonomie">
+<h2>7. Autonomie du Canada</h2>
+<div class="schema">
+  <div class="etape"><span class="tag">Dominion</span><p>Le Canada dépend du Royaume-Uni pour ses affaires extérieures.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">1919</span><p>Signature du traité de Versailles → siège à la Société des Nations.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">1931</span><p>Statut de Westminster : le Canada contrôle maintenant ses relations avec les autres pays.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">1939</span><p>Le Canada déclare lui-même la guerre → preuve concrète de son autonomie.</p></div>
+</div>
+</section>
+
+<section id="clerco">
+<h2>8. Clérico-nationalisme et rôle de l'Église</h2>
+<div class="carte">
+  <h3>Nationalisme basé sur la langue, la tradition et la survivance</h3>
+  <ul>
+    <li><em>L'Action française</em> : journal qui défend la survivance de la culture française.</li>
+    <li>Agriculture : voie vers l'indépendance économique.</li>
+  </ul>
+  <div class="note">Le clergé catholique conserve une forte influence sur la société québécoise. Il agit comme contrepoids aux transformations apportées par l'industrialisation, l'urbanisation et la culture de masse.</div>
+</div>
+<div class="carte">
+  <h3>Quelle place occupe l'Église catholique?</h3>
+  <ul>
+    <li><strong>Influence morale et culturelle :</strong> syndicats catholiques, éducation, santé.</li>
+    <li><strong>Effectif religieux :</strong> 1 prêtre pour 576 fidèles en 1931 — une présence considérable dans toutes les communautés.</li>
+    <li><strong>Coopératives :</strong> l'Église soutient le mouvement coopératif.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Programme de restauration sociale</h3>
+  <ul>
+    <li>L'Église étend son influence : création de l'<strong>École sociale populaire</strong> pour aider les travailleurs.</li>
+    <li>Propose une alternative au capitalisme libéral, fondée sur la doctrine sociale catholique.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Éducation et formation</h3>
+  <ul>
+    <li>À partir de 12 ans, les francophones fréquentent l'école en moins grand nombre que les anglophones.</li>
+    <li>Raisons : travaux agricoles, nécessité économique des familles.</li>
+    <li><strong>1943 :</strong> fréquentation scolaire obligatoire de 6 à 14 ans · école primaire publique gratuite.</li>
+    <li>Perfectionnement agricole : mécanisation, électrification des campagnes, subventions.</li>
+  </ul>
+</div>
+<div class="schema">
+  <div class="etape"><span class="tag">Idéologie</span><p>Défense de la langue, de la foi et des traditions canadiennes-françaises.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Institution</span><p>L'Église contrôle l'éducation, la santé et le mouvement syndical catholique.</p></div>
+  <div class="fleche"></div>
+  <div class="etape"><span class="tag">Réponse à la crise</span><p>Programme de restauration sociale et École sociale populaire.</p></div>
+</div>
+</section>
+
+<section id="guerre2">
+<h2>9. Seconde Guerre mondiale (1939-1945)</h2>
+<div class="carte">
+  <h3>Contexte et entrée en guerre</h3>
+  <ul>
+    <li>Dégradation de la situation en Europe durant les années 1930 → montée du fascisme.</li>
+    <li>Allemagne envahit la Pologne (1939) → début de la 2e Guerre mondiale.</li>
+    <li>Le Canada déclare lui-même la guerre à l'Allemagne (septembre 1939).</li>
+    <li>Loi sur les mesures de guerre · Censure.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Effort de guerre</h3>
+  <ul>
+    <li>Rationnement et récupération.</li>
+    <li>Hommes s'enrôlent dans l'armée.</li>
+    <li>Travail des femmes dans les usines de guerre.</li>
+    <li>Constructions et transformations d'usines pour la production militaire.</li>
+    <li>Production : uniformes, explosifs, armes, munitions.</li>
+    <li>La guerre met fin à la crise économique des années 1930.</li>
+  </ul>
+</div>
+<div class="carte">
+  <h3>Plébiscite sur la conscription</h3>
+  <p>Les forces alliées demandent plus de soldats canadiens. <strong>William Lyon Mackenzie King</strong> (premier ministre libéral) veut être libéré de sa promesse de ne pas imposer la conscription.</p>
+  <div class="opposition">
+    <div class="idee vert"><h4>Plusieurs Canadiens anglais</h4><p>Pour la conscription, plus de soldats aux Alliés.</p></div>
+    <div class="vs">VS</div>
+    <div class="idee rouge"><h4>Plusieurs Canadiens français</h4><p>Contre, comme en 1917. L'opposition est particulièrement forte au Québec, où plusieurs considèrent que le gouvernement ne respecte pas sa promesse.</p></div>
+  </div>
+  <p style="margin-top:.65rem">Loi sur la mobilisation des ressources nationales → conscription appliquée en 1944.</p>
+</div>
+<div class="carte">
+  <h3>Réformes d'Adélard Godbout</h3>
+  <ul>
+    <li><strong>1940 :</strong> droit de vote des femmes au Québec.</li>
+    <li><strong>1943 :</strong> fréquentation scolaire obligatoire de 6 à 14 ans.</li>
+    <li><strong>1944 :</strong> création d'Hydro-Québec.</li>
+  </ul>
+  <div class="note">Ces réformes annoncent une intervention plus grande de l'État québécois.</div>
+</div>
+<div class="carte">
+  <h3>Démobilisation</h3>
+  <ul>
+    <li>Création du ministère des anciens combattants (1944).</li>
+    <li>Aide financière et mesures d'emploi pour les soldats démobilisés.</li>
+  </ul>
+</div>
+</section>
+
+</main>
+<a class="haut" href="#haut" aria-label="Retour en haut">↑</a>
+<footer>Résumé mobile — Chapitre 2 · 1896-1945 · HQC404</footer>
+
+<script>
+(function(){
+  const sections = document.querySelectorAll('section[id]');
+  const liens = document.querySelectorAll('.nav-menu a');
+  const hamburger = document.getElementById('hamburger');
+  const menu = document.getElementById('nav-menu');
+  const titreActif = document.getElementById('nav-titre-actif');
+
+  // Ouvrir/fermer le menu
+  hamburger.addEventListener('click', function(){
+    const ouvert = menu.classList.toggle('ouvert');
+    hamburger.classList.toggle('ouvert', ouvert);
+    hamburger.setAttribute('aria-expanded', ouvert);
+  });
+
+  // Fermer le menu au clic sur un lien
+  liens.forEach(a => {
+    a.addEventListener('click', function(){
+      menu.classList.remove('ouvert');
+      hamburger.classList.remove('ouvert');
+      hamburger.setAttribute('aria-expanded', false);
+    });
+  });
+
+  // Onglet actif au défilement
+  function majActif(){
+    let courant = '';
+    sections.forEach(s => {
+      if(window.scrollY >= s.offsetTop - 90) courant = s.id;
+    });
+    liens.forEach(a => {
+      const estActif = a.getAttribute('href') === '#' + courant;
+      a.classList.toggle('actif', estActif);
+      if(estActif) titreActif.textContent = a.textContent;
+    });
+  }
+  window.addEventListener('scroll', majActif, {passive:true});
+  majActif();
+})();
+</script>
+</body>
+</html>
